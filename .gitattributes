@@ -7,6 +7,15 @@
 # Explicit language declarations for GitHub Linguist
 # This helps GitHub correctly identify the primary language of the repository
 ###############################################################################
+
+# Elixir
+*.ex linguist-language=Elixir
+*.exs linguist-language=Elixir
+*.eex linguist-language=Elixir
+*.heex linguist-language=HEEx
+*.leex linguist-language=Elixir
+
+# TypeScript / JavaScript
 *.ts linguist-language=TypeScript
 *.tsx linguist-language=TSX
 *.js linguist-language=JavaScript
@@ -14,33 +23,39 @@
 *.mjs linguist-language=JavaScript
 *.cjs linguist-language=JavaScript
 
-###############################################################################
-# YAML files
-###############################################################################
+# YAML
 *.yml linguist-language=YAML
 *.yaml linguist-language=YAML
 
-###############################################################################
-# JSON files
-###############################################################################
+# JSON
 *.json linguist-language=JSON
 *.jsonc linguist-language=JSON
 
-###############################################################################
-# Markdown files
-###############################################################################
+# Markdown
 *.md linguist-language=Markdown
 *.markdown linguist-language=Markdown
 
 ###############################################################################
 # Explicitly mark text files
 ###############################################################################
+
+# Elixir
+*.ex text
+*.exs text
+*.eex text
+*.heex text
+*.leex text
+*.formatter.exs text
+
+# TypeScript / JavaScript
 *.ts text
 *.tsx text
 *.js text
 *.jsx text
 *.mjs text
 *.cjs text
+
+# Web
 *.json text
 *.jsonc text
 *.yml text
@@ -79,6 +94,7 @@ tsconfig*.json text
 package-lock.json text
 yarn.lock text
 pnpm-lock.yaml text
+mix.lock text
 
 ###############################################################################
 # Explicitly mark binary files
@@ -131,6 +147,9 @@ pnpm-lock.yaml text
 *.class binary
 *.jar binary
 *.war binary
+*.beam binary
+*.ez binary
+*.NIF binary
 
 ###############################################################################
 # Diff behavior for specific file types
@@ -144,3 +163,7 @@ pnpm-lock.yaml text
 # YAML files
 *.yml diff=yaml
 *.yaml diff=yaml
+
+# Elixir files
+*.ex diff=elixir
+*.exs diff=elixir

@@ -1,4 +1,38 @@
 # ==========================================
+# Elixir / Phoenix
+# ==========================================
+# Build artifacts
+_build/
+deps/
+
+# Elixir archives
+*.ez
+
+# Erlang crash dumps
+erl_crash.dump
+
+# Fetch cache
+.fetch
+
+# Secret configs (never commit secrets)
+config/*.secret.exs
+config/dev.secret.exs
+config/test.secret.exs
+config/prod.secret.exs
+
+# Phoenix static assets (if generated)
+priv/static/
+
+# Coverage reports
+cover/
+test/coverage/
+
+# Dialyzer PLT files
+priv/plts/
+*.plt
+*.plt.hash
+
+# ==========================================
 # Node.js
 # ==========================================
 # Dependencies
@@ -57,3 +91,12 @@ tmp/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# ==========================================
+# IDE / Editor
+# ==========================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
