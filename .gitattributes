@@ -7,6 +7,13 @@
 # Explicit language declarations for GitHub Linguist
 ###############################################################################
 
+# Go
+*.go linguist-language=Go
+go.mod linguist-language=Go
+go.sum linguist-language=Go
+go.work linguist-language=Go
+go.work.sum linguist-language=Go
+
 # Rust
 *.rs linguist-language=Rust
 *.toml linguist-language=TOML
@@ -42,6 +49,13 @@
 ###############################################################################
 # Explicitly mark text files
 ###############################################################################
+
+# Go
+*.go text
+go.mod text
+go.sum text
+go.work text
+go.work.sum text
 
 # Rust
 *.rs text
@@ -174,6 +188,7 @@ Cargo.lock text
 # Diff behavior for specific file types
 ###############################################################################
 
+*.go diff=go
 *.json diff=json
 *.md diff=markdown
 *.yml diff=yaml

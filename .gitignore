@@ -1,4 +1,44 @@
 # ==========================================
+# Go
+# ==========================================
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file (опционально — можно закоммитить)
+# go.work
+# go.work.sum
+
+# Go module cache
+$GOPATH/pkg/
+$GOROOT/pkg/
+~/go/pkg/
+~/go/bin/
+
+# Go build cache
+.cache/
+go-build/
+
+# Dependency directories
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==========================================
 # Rust / Tauri
 # ==========================================
 # Build artifacts
@@ -77,7 +117,6 @@ tmp/
 *.AppImage
 *.rpm
 *.msi
-*.exe
 *.dmg
 *.app
 *.apk
@@ -93,12 +132,3 @@ tmp/
 .Trashes
 ehthumbs.db
 Thumbs.db
-
-# ==========================================
-# IDE / Editor
-# ==========================================
-.idea/
-.vscode/
-*.swp
-*.swo
-*~
