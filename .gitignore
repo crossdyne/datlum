@@ -1,0 +1,54 @@
+# ==========================================
+# Node.js
+# ==========================================
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+
+# Framework-specific build folders
+.next/
+.nuxt/
+.svelte-kit/
+.angular/
+
+# Logs
+npm-debug.log*
+*.log
+
+# Testing & Coverage
+coverage/
+.nyc_output/
+
+# Environment variables
+.env
+
+# Package manager caches (optional, but useful in monorepos)
+.cache/
+.parcel-cache/
+
+# ==========================================
+# Nx
+# ==========================================
+# Nx cache and daemon
+.nx/
+tmp/
+
+# Nx Cloud (if used)
+.nx/workspace-data/
+
+# ==========================================
+# OS generated files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
