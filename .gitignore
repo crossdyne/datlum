@@ -1,33 +1,38 @@
 # ==========================================
-# Elixir / Phoenix
+# Rust / Tauri
 # ==========================================
 # Build artifacts
+target/
+**/target/
+
+# Tauri generated files
+gen/
+**/gen/
+
+# Rust debug builds
+debug/
+
+# Cargo build cache
+.cargo-cache/
+
+# Rust analyzer
+rust-analyzer/
+
+# ==========================================
+# Elixir / Phoenix
+# ==========================================
 _build/
 deps/
-
-# Elixir archives
 *.ez
-
-# Erlang crash dumps
 erl_crash.dump
-
-# Fetch cache
 .fetch
-
-# Secret configs (never commit secrets)
 config/*.secret.exs
 config/dev.secret.exs
 config/test.secret.exs
 config/prod.secret.exs
-
-# Phoenix static assets (if generated)
 priv/static/
-
-# Coverage reports
 cover/
 test/coverage/
-
-# Dialyzer PLT files
 priv/plts/
 *.plt
 *.plt.hash
@@ -35,34 +40,21 @@ priv/plts/
 # ==========================================
 # Node.js
 # ==========================================
-# Dependencies
 node_modules/
 .pnp
 .pnp.js
-
-# Build outputs
 dist/
 build/
 out/
-
-# Framework-specific build folders
 .next/
 .nuxt/
 .svelte-kit/
 .angular/
-
-# Logs
 npm-debug.log*
 *.log
-
-# Testing & Coverage
 coverage/
 .nyc_output/
-
-# Environment variables
 .env
-
-# Package manager caches (optional, but useful in monorepos)
 .cache/
 .parcel-cache/
 
@@ -74,12 +66,22 @@ coverage/
 # ==========================================
 # Nx
 # ==========================================
-# Nx cache and daemon
 .nx/
 tmp/
-
-# Nx Cloud (if used)
 .nx/workspace-data/
+
+# ==========================================
+# Tauri builds (optional — если не хотите коммитить бинарники)
+# ==========================================
+*.deb
+*.AppImage
+*.rpm
+*.msi
+*.exe
+*.dmg
+*.app
+*.apk
+*.aab
 
 # ==========================================
 # OS generated files

@@ -5,8 +5,12 @@
 
 ###############################################################################
 # Explicit language declarations for GitHub Linguist
-# This helps GitHub correctly identify the primary language of the repository
 ###############################################################################
+
+# Rust
+*.rs linguist-language=Rust
+*.toml linguist-language=TOML
+*.lock linguist-language=TOML
 
 # Elixir
 *.ex linguist-language=Elixir
@@ -38,6 +42,13 @@
 ###############################################################################
 # Explicitly mark text files
 ###############################################################################
+
+# Rust
+*.rs text
+*.toml text
+Cargo.lock text
+Cargo.toml text
+build.rs text
 
 # Elixir
 *.ex text
@@ -90,15 +101,17 @@ project.json text
 workspace.json text
 tsconfig*.json text
 
-# Lock files (should be text for proper diffing)
+# Lock files
 package-lock.json text
 yarn.lock text
 pnpm-lock.yaml text
 mix.lock text
+Cargo.lock text
 
 ###############################################################################
 # Explicitly mark binary files
 ###############################################################################
+
 # Images
 *.png binary
 *.jpg binary
@@ -139,7 +152,7 @@ mix.lock text
 *.ogg binary
 *.wav binary
 
-# Other binary formats
+# Executables / binaries
 *.exe binary
 *.dll binary
 *.so binary
@@ -150,20 +163,22 @@ mix.lock text
 *.beam binary
 *.ez binary
 *.NIF binary
+*.o binary
+*.a binary
+*.rlib binary
+
+# Tauri generated
+*.icns binary
 
 ###############################################################################
 # Diff behavior for specific file types
 ###############################################################################
-# Treat JSON files as text for better diffs
+
 *.json diff=json
-
-# Markdown files
 *.md diff=markdown
-
-# YAML files
 *.yml diff=yaml
 *.yaml diff=yaml
-
-# Elixir files
 *.ex diff=elixir
 *.exs diff=elixir
+*.rs diff=rust
+*.toml diff=toml
