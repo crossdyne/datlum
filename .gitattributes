@@ -1,0 +1,146 @@
+###############################################################################
+# Set default behavior to automatically normalize line endings.
+###############################################################################
+* text=auto
+
+###############################################################################
+# Explicit language declarations for GitHub Linguist
+# This helps GitHub correctly identify the primary language of the repository
+###############################################################################
+*.ts linguist-language=TypeScript
+*.tsx linguist-language=TSX
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+*.mjs linguist-language=JavaScript
+*.cjs linguist-language=JavaScript
+
+###############################################################################
+# YAML files
+###############################################################################
+*.yml linguist-language=YAML
+*.yaml linguist-language=YAML
+
+###############################################################################
+# JSON files
+###############################################################################
+*.json linguist-language=JSON
+*.jsonc linguist-language=JSON
+
+###############################################################################
+# Markdown files
+###############################################################################
+*.md linguist-language=Markdown
+*.markdown linguist-language=Markdown
+
+###############################################################################
+# Explicitly mark text files
+###############################################################################
+*.ts text
+*.tsx text
+*.js text
+*.jsx text
+*.mjs text
+*.cjs text
+*.json text
+*.jsonc text
+*.yml text
+*.yaml text
+*.md text
+*.markdown text
+*.txt text
+*.xml text
+*.html text
+*.htm text
+*.css text
+*.scss text
+*.sass text
+*.less text
+*.graphql text
+*.gql text
+
+# Config files
+*.config text
+*.conf text
+*.ini text
+*.env text
+.editorconfig text
+.eslintrc text
+.prettierrc text
+.stylelintrc text
+.babelrc text
+
+# Nx and build tool configs
+nx.json text
+project.json text
+workspace.json text
+tsconfig*.json text
+
+# Lock files (should be text for proper diffing)
+package-lock.json text
+yarn.lock text
+pnpm-lock.yaml text
+
+###############################################################################
+# Explicitly mark binary files
+###############################################################################
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg binary
+*.webp binary
+*.avif binary
+
+# Fonts
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.eot binary
+
+# Archives
+*.zip binary
+*.tar binary
+*.gz binary
+*.rar binary
+*.7z binary
+
+# Documents
+*.pdf binary
+*.doc binary
+*.docx binary
+*.xls binary
+*.xlsx binary
+*.ppt binary
+*.pptx binary
+
+# Media
+*.mp3 binary
+*.mp4 binary
+*.webm binary
+*.ogg binary
+*.wav binary
+
+# Other binary formats
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+*.class binary
+*.jar binary
+*.war binary
+
+###############################################################################
+# Diff behavior for specific file types
+###############################################################################
+# Treat JSON files as text for better diffs
+*.json diff=json
+
+# Markdown files
+*.md diff=markdown
+
+# YAML files
+*.yml diff=yaml
+*.yaml diff=yaml
