@@ -7,7 +7,11 @@
         "doc": "docs"
     },
     "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1"
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "tauri:dev": "cd apps/native && TAURI_CLI_CONFIG_DEPTH=0 npx tauri dev",
+        "tauri:build": "cd apps/native && TAURI_CLI_CONFIG_DEPTH=0 npx tauri build",
+        "tauri:android:dev": "cd apps/native && TAURI_CLI_CONFIG_DEPTH=0 npx tauri android dev",
+        "tauri:android:build": "cd apps/native && TAURI_CLI_CONFIG_DEPTH=0 npx tauri android build"
     },
     "repository": {
         "type": "git",
