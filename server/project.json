@@ -1,0 +1,42 @@
+{
+    "name": "server",
+    "$schema": "../node_modules/nx/schemas/project-schema.json",
+    "sourceRoot": "server",
+    "projectType": "application",
+    "targets": {
+        "serve": {
+            "executor": "nx:run-commands",
+            "options": {
+                "command": "mix phx.server",
+                "cwd": "server"
+            },
+            "configurations": {
+                "watch": {
+                    "command": "mix phx.server",
+                    "cwd": "server"
+                },
+                "production": {
+                    "command": "MIX_ENV=prod mix phx.server",
+                    "cwd": "server"
+                }
+            }
+        },
+        "build": {
+            "executor": "nx:run-commands",
+            "options": {
+                "command": "mix deps.get && mix compile",
+                "cwd": "server"
+            },
+            "configurations": {
+                "watch": {
+                    "command": "mix compile --force",
+                    "cwd": "server"
+                },
+                "production": {
+                    "command": "MIX_ENV=prod mix release",
+                    "cwd": "server"
+                }
+            }
+        }
+    }
+}

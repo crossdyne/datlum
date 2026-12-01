@@ -1,4 +1,4 @@
-module datlum/agent/host
+module datlum/agents/host
 
 go 1.22
 

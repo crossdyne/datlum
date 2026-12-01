@@ -1,0 +1,32 @@
+{
+    "name": "native",
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "sourceRoot": "apps/native",
+    "projectType": "application",
+    "targets": {
+        "serve": {
+            "executor": "nx:run-commands",
+            "options": {
+                "command": "npx tauri dev --config tauri.conf.json",
+                "cwd": "apps/native"
+            }
+        },
+        "build": {
+            "executor": "nx:run-commands",
+            "options": {
+                "command": "npx tauri build --config tauri.conf.json",
+                "cwd": "apps/native"
+            },
+            "configurations": {
+                "debug": {
+                    "command": "npx tauri build --debug --config tauri.conf.json",
+                    "cwd": "apps/native"
+                },
+                "production": {
+                    "command": "npx tauri build --config tauri.conf.json",
+                    "cwd": "apps/native"
+                }
+            }
+        }
+    }
+}

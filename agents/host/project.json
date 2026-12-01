@@ -1,0 +1,38 @@
+{
+    "name": "host",
+    "$schema": "../../node_modules/nx/schemas/project-schema.json",
+    "sourceRoot": "agents/host",
+    "projectType": "application",
+    "targets": {
+        "serve": {
+            "executor": "nx:run-commands",
+            "options": {
+                "command": "go run .",
+                "cwd": ".",
+                "cache": false
+            },
+            "configurations": {
+                "watch":      { "command": "go run .", "cwd": "." },
+                "production": { "command": "go run .", "cwd": "." }
+            }
+        },
+        "build": {
+            "executor": "nx:run-commands",
+            "options": {
+                "command": "go build -o dist/agents/host/host .",
+                "cwd": ".",
+                "cache": false
+            },
+            "configurations": {
+                "production": {
+                    "command": "go build -o dist/agents/host/host .",
+                    "cwd": "."
+                }
+            }
+        },
+        "test": {
+            "executor": "nx:run-commands",
+            "options": { "command": "go test ./...", "cwd": "." }
+        }
+    }
+}
