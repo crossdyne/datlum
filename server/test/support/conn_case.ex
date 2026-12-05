@@ -1,4 +1,4 @@
-defmodule DatlumServerWeb.ConnCase do
+defmodule HostwaveServerWeb.ConnCase do
   @moduledoc """
   This module defines the test case to be used by
   tests that require setting up a connection.
@@ -11,7 +11,7 @@ defmodule DatlumServerWeb.ConnCase do
   we enable the SQL sandbox, so changes done to the database
   are reverted at the end of every test. If you are using
   PostgreSQL, you can even run database tests asynchronously
-  by setting `use DatlumServerWeb.ConnCase, async: true`, although
+  by setting `use HostwaveServerWeb.ConnCase, async: true`, although
   this option is not recommended for other databases.
   """
 
@@ -20,19 +20,19 @@ defmodule DatlumServerWeb.ConnCase do
   using do
     quote do
       # The default endpoint for testing
-      @endpoint DatlumServerWeb.Endpoint
+      @endpoint HostwaveServerWeb.Endpoint
 
-      use DatlumServerWeb, :verified_routes
+      use HostwaveServerWeb, :verified_routes
 
       # Import conveniences for testing with connections
       import Plug.Conn
       import Phoenix.ConnTest
-      import DatlumServerWeb.ConnCase
+      import HostwaveServerWeb.ConnCase
     end
   end
 
   setup tags do
-    DatlumServer.DataCase.setup_sandbox(tags)
+    HostwaveServer.DataCase.setup_sandbox(tags)
     {:ok, conn: Phoenix.ConnTest.build_conn()}
   end
 end

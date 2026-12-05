@@ -5,7 +5,7 @@
 # Inside the script, you can read and write to any of your
 # repositories directly:
 #
-#     DatlumServer.Repo.insert!(%DatlumServer.SomeSchema{})
+#     HostwaveServer.Repo.insert!(%HostwaveServer.SomeSchema{})
 #
 # We recommend using the bang functions (`insert!`, `update!`
 # and so on) as they will fail if something goes wrong.

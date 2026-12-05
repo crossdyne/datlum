@@ -1,6 +1,6 @@
-defmodule DatlumServer do
+defmodule HostwaveServer do
   @moduledoc """
-  DatlumServer keeps the contexts that define your domain
+  HostwaveServer keeps the contexts that define your domain
   and business logic.
 
   Contexts are also responsible for managing your data, regardless

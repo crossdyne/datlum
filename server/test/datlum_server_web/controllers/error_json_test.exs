@@ -1,12 +1,12 @@
-defmodule DatlumServerWeb.ErrorJSONTest do
-  use DatlumServerWeb.ConnCase, async: true
+defmodule HostwaveServerWeb.ErrorJSONTest do
+  use HostwaveServerWeb.ConnCase, async: true
 
   test "renders 404" do
-    assert DatlumServerWeb.ErrorJSON.render("404.json", %{}) == %{errors: %{detail: "Not Found"}}
+    assert HostwaveServerWeb.ErrorJSON.render("404.json", %{}) == %{errors: %{detail: "Not Found"}}
   end
 
   test "renders 500" do
-    assert DatlumServerWeb.ErrorJSON.render("500.json", %{}) ==
+    assert HostwaveServerWeb.ErrorJSON.render("500.json", %{}) ==
              %{errors: %{detail: "Internal Server Error"}}
   end
 end

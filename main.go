@@ -2,7 +2,7 @@ package main
 
 import (
     "log"
-    "datlum/agents/host"
+    "hostwave/agents/host"
 )
 
 func main() {

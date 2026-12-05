@@ -1,18 +1,18 @@
 import Config
 
 # Configure database
-config :datlum_server, DatlumServer.Repo,
+config :hostwave_server, HostwaveServer.Repo,
   username: "postgres",
   password: "postgres",
   hostname: "localhost",
-  database: "datlum_server_dev",
+  database: "hostwave_server_dev",
   stacktrace: true,
   show_sensitive_data_on_connection_error: true,
   pool_size: 10
 
 # For development, we disable any cache and enable
 # debugging and code reloading.
-config :datlum_server, DatlumServerWeb.Endpoint,
+config :hostwave_server, HostwaveServerWeb.Endpoint,
   http: [ip: {127, 0, 0, 1}],
   check_origin: false,
   code_reloader: true,

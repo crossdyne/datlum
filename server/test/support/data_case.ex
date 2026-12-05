@@ -1,4 +1,4 @@
-defmodule DatlumServer.DataCase do
+defmodule HostwaveServer.DataCase do
   @moduledoc """
   This module defines the setup for tests requiring
   access to the application's data layer.
@@ -10,7 +10,7 @@ defmodule DatlumServer.DataCase do
   we enable the SQL sandbox, so changes done to the database
   are reverted at the end of every test. If you are using
   PostgreSQL, you can even run database tests asynchronously
-  by setting `use DatlumServer.DataCase, async: true`, although
+  by setting `use HostwaveServer.DataCase, async: true`, although
   this option is not recommended for other databases.
   """
 
@@ -18,17 +18,17 @@ defmodule DatlumServer.DataCase do
 
   using do
     quote do
-      alias DatlumServer.Repo
+      alias HostwaveServer.Repo
 
       import Ecto
       import Ecto.Changeset
       import Ecto.Query
-      import DatlumServer.DataCase
+      import HostwaveServer.DataCase
     end
   end
 
   setup tags do
-    DatlumServer.DataCase.setup_sandbox(tags)
+    HostwaveServer.DataCase.setup_sandbox(tags)
     :ok
   end
 

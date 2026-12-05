@@ -1,12 +1,12 @@
-defmodule DatlumServerWeb do
+defmodule HostwaveServerWeb do
   @moduledoc """
   The entrypoint for defining your web interface, such
   as controllers, components, channels, and so on.
 
   This can be used in your application as:
 
-      use DatlumServerWeb, :controller
-      use DatlumServerWeb, :html
+      use HostwaveServerWeb, :controller
+      use HostwaveServerWeb, :html
 
   The definitions below will be executed for every controller,
   component, etc, so keep them short and clean, focused
@@ -46,9 +46,9 @@ defmodule DatlumServerWeb do
   def verified_routes do
     quote do
       use Phoenix.VerifiedRoutes,
-        endpoint: DatlumServerWeb.Endpoint,
-        router: DatlumServerWeb.Router,
-        statics: DatlumServerWeb.static_paths()
+        endpoint: HostwaveServerWeb.Endpoint,
+        router: HostwaveServerWeb.Router,
+        statics: HostwaveServerWeb.static_paths()
     end
   end
 

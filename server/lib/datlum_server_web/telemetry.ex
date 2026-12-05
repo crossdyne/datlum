@@ -1,4 +1,4 @@
-defmodule DatlumServerWeb.Telemetry do
+defmodule HostwaveServerWeb.Telemetry do
   use Supervisor
   import Telemetry.Metrics
 
@@ -53,23 +53,23 @@ defmodule DatlumServerWeb.Telemetry do
       ),
 
       # Database Metrics
-      summary("datlum_server.repo.query.total_time",
+      summary("hostwave_server.repo.query.total_time",
         unit: {:native, :millisecond},
         description: "The sum of the other measurements"
       ),
-      summary("datlum_server.repo.query.decode_time",
+      summary("hostwave_server.repo.query.decode_time",
         unit: {:native, :millisecond},
         description: "The time spent decoding the data received from the database"
       ),
-      summary("datlum_server.repo.query.query_time",
+      summary("hostwave_server.repo.query.query_time",
         unit: {:native, :millisecond},
         description: "The time spent executing the query"
       ),
-      summary("datlum_server.repo.query.queue_time",
+      summary("hostwave_server.repo.query.queue_time",
         unit: {:native, :millisecond},
         description: "The time spent waiting for a database connection"
       ),
-      summary("datlum_server.repo.query.idle_time",
+      summary("hostwave_server.repo.query.idle_time",
         unit: {:native, :millisecond},
         description:
           "The time the connection spent waiting before being checked out for the query"
@@ -87,7 +87,7 @@ defmodule DatlumServerWeb.Telemetry do
     [
       # A module, function and arguments to be invoked periodically.
       # This function must call :telemetry.execute/3 and a metric must be added above.
-      # {DatlumServerWeb, :count_users, []}
+      # {HostwaveServerWeb, :count_users, []}
     ]
   end
 end

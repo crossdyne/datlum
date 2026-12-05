@@ -1,5 +1,5 @@
 {
-    "name": "datlum",
+    "name": "hostwave",
     "version": "1.0.0",
     "description": "",
     "main": "index.js",
@@ -15,16 +15,16 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/crossdyne/datlum.git"
+        "url": "git+https://github.com/crossdyne/hostwave.git"
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "type": "commonjs",
     "bugs": {
-        "url": "https://github.com/crossdyne/datlum/issues"
+        "url": "https://github.com/crossdyne/hostwaveissues"
     },
-    "homepage": "https://github.com/crossdyne/datlum#readme",
+    "homepage": "https://github.com/crossdyne/hostwave#readme",
     "devDependencies": {
         "@angular-devkit/core": "~22.2.0",
         "@angular-devkit/schematics": "~22.2.0",

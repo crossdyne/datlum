@@ -1,5 +1,5 @@
-defmodule DatlumServer.Repo do
+defmodule HostwaveServer.Repo do
   use Ecto.Repo,
-    otp_app: :datlum_server,
+    otp_app: :hostwave_server,
     adapter: Ecto.Adapters.Postgres
 end

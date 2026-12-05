@@ -1,4 +1,4 @@
-defmodule DatlumServer.Application do
+defmodule HostwaveServer.Application do
   # See https://elixir.hexdocs.pm/Application.html
   # for more information on OTP Applications
   @moduledoc false
@@ -8,19 +8,19 @@ defmodule DatlumServer.Application do
   @impl true
   def start(_type, _args) do
     children = [
-      DatlumServerWeb.Telemetry,
-      # DatlumServer.Repo,
-      {DNSCluster, query: Application.get_env(:datlum_server, :dns_cluster_query) || :ignore},
-      {Phoenix.PubSub, name: DatlumServer.PubSub},
-      # Start a worker by calling: DatlumServer.Worker.start_link(arg)
-      # {DatlumServer.Worker, arg},
+      HostwaveServerWeb.Telemetry,
+      # HostwaveServer.Repo,
+      {DNSCluster, query: Application.get_env(:hostwave_server, :dns_cluster_query) || :ignore},
+      {Phoenix.PubSub, name: HostwaveServer.PubSub},
+      # Start a worker by calling: HostwaveServer.Worker.start_link(arg)
+      # {HostwaveServer.Worker, arg},
       # Start to serve requests, typically the last entry
-      DatlumServerWeb.Endpoint
+      HostwaveServerWeb.Endpoint
     ]
 
     # See https://elixir.hexdocs.pm/Supervisor.html
     # for other strategies and supported options
-    opts = [strategy: :one_for_one, name: DatlumServer.Supervisor]
+    opts = [strategy: :one_for_one, name: HostwaveServer.Supervisor]
     Supervisor.start_link(children, opts)
   end
 
@@ -28,7 +28,7 @@ defmodule DatlumServer.Application do
   # whenever the application is updated.
   @impl true
   def config_change(changed, _new, removed) do
-    DatlumServerWeb.Endpoint.config_change(changed, removed)
+    HostwaveServerWeb.Endpoint.config_change(changed, removed)
     :ok
   end
 end

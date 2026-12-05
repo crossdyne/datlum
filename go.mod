@@ -1,7 +1,7 @@
-module datlum
+module hostwave
 
 go 1.22
 
-require datlum/agents/host v0.0.0
+require hostwave/agents/host v0.0.0
 
-replace datlum/agents/host => ./agents/host
+replace hostwave/agents/host => ./agents/host

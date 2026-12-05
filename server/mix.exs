@@ -1,9 +1,9 @@
-defmodule DatlumServer.MixProject do
+defmodule HostwaveServer.MixProject do
   use Mix.Project
 
   def project do
     [
-      app: :datlum_server,
+      app: :hostwave_server,
       version: "0.1.0",
       elixir: "~> 1.17",
       elixirc_paths: elixirc_paths(Mix.env()),
@@ -19,7 +19,7 @@ defmodule DatlumServer.MixProject do
   # Type `mix help compile.app` for more information.
   def application do
     [
-      mod: {DatlumServer.Application, []},
+      mod: {HostwaveServer.Application, []},
       extra_applications: [:logger, :runtime_tools]
     ]
   end

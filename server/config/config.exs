@@ -7,19 +7,19 @@
 # General application configuration
 import Config
 
-config :datlum_server,
-  ecto_repos: [DatlumServer.Repo],
+config :hostwave_server,
+  ecto_repos: [HostwaveServer.Repo],
   generators: [timestamp_type: :utc_datetime]
 
 # Configure the endpoint
-config :datlum_server, DatlumServerWeb.Endpoint,
+config :hostwave_server, HostwaveServerWeb.Endpoint,
   url: [host: "localhost"],
   adapter: Bandit.PhoenixAdapter,
   render_errors: [
-    formats: [json: DatlumServerWeb.ErrorJSON],
+    formats: [json: HostwaveServerWeb.ErrorJSON],
     layout: false
   ],
-  pubsub_server: DatlumServer.PubSub
+  pubsub_server: HostwaveServer.PubSub
 
 # Configure Elixir's Logger
 config :logger, :default_formatter,

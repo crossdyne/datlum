@@ -1,9 +1,9 @@
-defmodule DatlumServerWeb.Endpoint do
-  use Phoenix.Endpoint, otp_app: :datlum_server
+defmodule HostwaveServerWeb.Endpoint do
+  use Phoenix.Endpoint, otp_app: :hostwave_server
 
   if code_reloading? do
     plug Phoenix.CodeReloader
-    # plug Phoenix.Ecto.CheckRepoStatus, otp_app: :datlum_server
+    # plug Phoenix.Ecto.CheckRepoStatus, otp_app: :hostwave_server
   end
 
   plug Plug.RequestId
@@ -16,5 +16,5 @@ defmodule DatlumServerWeb.Endpoint do
 
   plug Plug.MethodOverride
   plug Plug.Head
-  plug DatlumServerWeb.Router
+  plug HostwaveServerWeb.Router
 end
